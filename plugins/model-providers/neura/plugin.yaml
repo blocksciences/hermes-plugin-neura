@@ -1,0 +1,5 @@
+name: neura-provider
+kind: model-provider
+version: 1.0.0
+description: Neura Compute — agent inference with owner-set spend limits and signed receipts
+author: Neura Industries, Inc.
